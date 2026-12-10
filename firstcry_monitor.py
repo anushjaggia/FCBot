@@ -128,6 +128,10 @@ PRODUCTS = [
     "label": "Hot Wheels Ferrari F2004 - Dark Red",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-ferrari-f2004-die-cast-free-wheel-toy-car-dark-red/24473264/product-detail",
     },
+    {
+    "label": "Hot Wheels Ferrari 308 GTS (33/250) - Red",
+    "url": "https://www.firstcry.com/hot-wheels/hot-wheels-ferrari-308-gts-die-cast-carferrari-series-33-250-red/25052440/product-detail",
+    },
 ]
 
 PINCODE = os.environ.get("PINCODE", "201012")
